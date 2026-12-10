@@ -1,6 +1,6 @@
 # N.O.M.A.D Desktop user guide
 
-This guide is for **N.O.M.A.D Desktop 0.5.10**. In the app, **About** shows
+This guide is for **N.O.M.A.D Desktop 0.5.11**. In the app, **About** shows
 which version you have.
 
 N.O.M.A.D Desktop is the Windows companion to the N.O.M.A.D phone app. The
@@ -328,7 +328,9 @@ stretch there.
 - **Segment splitting**: whether long moving stretches are split **By road**
   (at each change of road) or **By signal/crossing** (at each signal and
   crossing passed, and at a turn onto another road that the map confirms).
-  Applies to trips checked from then on.
+  A signal on a road crossing over or under a motorway or tunnel the trip
+  drove along isn't counted as passed. Applies to trips checked from then
+  on.
 - **Trip details**: how many trips still have road names, cross streets or
   signals to look up; **Resolve now** looks them all up online
   (OpenStreetMap's Overpass and Nominatim, OSRM, and Valhalla when Overpass
