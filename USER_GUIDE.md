@@ -1,6 +1,6 @@
 # N.O.M.A.D Desktop user guide
 
-This guide is for **N.O.M.A.D Desktop 0.5.12**. In the app, **About** shows
+This guide is for **N.O.M.A.D Desktop 0.5.13**. In the app, **About** shows
 which version you have.
 
 N.O.M.A.D Desktop is the Windows companion to the N.O.M.A.D phone app. The
@@ -328,15 +328,21 @@ stretch there.
 - **Segment splitting**: whether long moving stretches are split **By road**
   (at each change of road) or **By signal/crossing** (at each signal and
   crossing passed, and at a turn onto another road that the map confirms).
-  A signal on a road crossing over or under a motorway or tunnel the trip
-  drove along isn't counted as passed. Applies to trips checked from then
-  on.
+  While the trip was on a motorway or in a tunnel, a signal on a road above,
+  below or beside it isn't counted as passed. The same goes for a motorway
+  ramp when the map shows the signal is on another road; if the ramp meets a
+  road or has a signal there, or the map can't tell, the signal still counts.
+  This needs a traffic signal dataset that covers the trip. Applies to trips
+  checked from then on.
 - **Trip details**: how many trips still have road names, cross streets or
   signals to look up; **Resolve now** looks them all up online
   (OpenStreetMap's Overpass and Nominatim, OSRM, and Valhalla when Overpass
   is unavailable). It can take a few minutes per trip; **Stop** ends it
   early. If some trips can't be checked, it says how many and why — the
-  rest are still saved — so run it again later for those.
+  rest are still saved — so run it again later for those. A stop near a
+  signal is checked against the map too, so a jam on a motorway isn't
+  counted as waiting at the signal above or below it; while the map services
+  can't be reached, that stop stays unresolved until a later **Resolve now**.
 - **Export trips**: a zip of every trip's CSV, XLSX and GPX — the last 7, 30,
   90, 180 or 365 days, or all trips — saved to `Downloads\Nomad`.
 - **Delete trips**: remove trips older than 30, 90, 180 or 365 days from this
